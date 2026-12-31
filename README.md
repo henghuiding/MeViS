@@ -359,8 +359,9 @@ A majority of videos in MeViS are from [MOSE: Complex Video Object Segmentation 
 @article{MOSEv2,
   title={{MOSEv2}: A More Challenging Dataset for Video Object Segmentation in Complex Scenes},
   author={Ding, Henghui and Ying, Kaining and Liu, Chang and He, Shuting and Jiang, Xudong and Jiang, Yu-Gang and Torr, Philip HS and Bai, Song},
-  journal={arXiv preprint arXiv:2508.05630},
-  year={2025}
+  journal={IEEE Transactions on Pattern Analysis and Machine Intelligence},
+  year={2027},
+  publisher={IEEE}
 }
 @inproceedings{MOSE,
   title={{MOSE}: A New Dataset for Video Object Segmentation in Complex Scenes},
